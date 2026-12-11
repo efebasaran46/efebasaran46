@@ -12,7 +12,7 @@ I am Muhammet Efe.
 
 
 📜 Sertifikalarım / Certifications
-[![Sertifika Adı](./CS50x(1).png)](https://cs50.harvard.edu/certificates/60d120c9-e5e0-4fa2-9127-16dbab87fcb8)
+[![Sertifika Adı](./CS50x (1).png)](https://cs50.harvard.edu/certificates/60d120c9-e5e0-4fa2-9127-16dbab87fcb8)
 
 
 📊 GitHub İstatistikleri
