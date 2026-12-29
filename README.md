@@ -23,5 +23,5 @@ I am Muhammet Efe Başaran.
 
 • CS50x: Introduction to Computer Science — Harvard University (2026)
 
-!(CS50x Sertificate)[CS50x.png]
+![CS50x Sertificate](CS50x.png)
 📊 GitHub Stats
