@@ -22,7 +22,7 @@ I am Muhammet Efe Başaran.
 
 
 
-
+[![Commit Kingdom](https://api.commitkingdom.com/cards/A_NR5J2237-Eu9LK3RGADIHk.svg?period=week&lang=tr)](https://commitkingdom.com)
 
 📜 Certifications
 
